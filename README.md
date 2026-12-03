@@ -35,18 +35,17 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **02 Dec 2026, 06:41 PM IST**  
+Last updated: **03 Dec 2026, 10:54 PM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Bread and Fred** - free until `03 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/bread-and-fred-1db362))
-- **Firestone – Idle Clicker Online RPG** - free until `03 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/firestone-online-idle-rpg-bfd04b))
+- **Strange Antiquities** - free until `10 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/strange-antiquities-e37660))
 
 ### Upcoming on Epic
-- **Strange Antiquities** - starts `03 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/strange-antiquities-e37660))
+- **Mystery Game 1 - Holiday Sale 2026** - starts `10 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
 
 ### Steam
-- No Steam freebies found.
+- **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1))
 <!-- README_AUTO_SECTION:END -->
 
 ---
