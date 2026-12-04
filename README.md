@@ -35,7 +35,7 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **03 Dec 2026, 10:54 PM IST**  
+Last updated: **05 Dec 2026, 04:10 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
@@ -45,7 +45,10 @@ Source: Epic fallback from saved state, Steam live data
 - **Mystery Game 1 - Holiday Sale 2026** - starts `10 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
 
 ### Steam
-- **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_1))
+- **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2))
+- **Fallout 76** - Free Weekend ([Open](https://store.steampowered.com/app/1151340))
+- **Starship Troopers: Extermination** - Free Weekend ([Open](https://store.steampowered.com/app/1268750))
+- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1))
 <!-- README_AUTO_SECTION:END -->
 
 ---
