@@ -35,18 +35,19 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **17 Dec 2026, 04:12 AM IST**  
+Last updated: **18 Dec 2026, 01:22 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Skull and Bones Deluxe Edition** - free until `17 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/skull-and-bones--deluxe-edition))
+- **My Time at Sandrock** - free until `18 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/my-time-at-sandrock))
 
 ### Upcoming on Epic
-- **Mystery Game 2 - Holiday Sale 2026** - starts `17 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
+- **Mystery Game 3 - Holiday Sale 2026** - starts `18 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
 
 ### Steam
-- **Edge of Memories - Legacy Costume Pack** - Free to Keep ([Open](https://store.steampowered.com/app/3896600/Edge_of_Memories_Legacy_Costume_Pack/?snr=1_7_7_2300_150_2))
-- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_1))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4))
+- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
 <!-- README_AUTO_SECTION:END -->
 
 ---
