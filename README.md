@@ -35,19 +35,20 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **18 Dec 2026, 01:22 AM IST**  
+Last updated: **20 Dec 2026, 12:43 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **My Time at Sandrock** - free until `18 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/my-time-at-sandrock))
+- **1000xRESIST** - free until `20 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/1000xresist-fd0537))
 
 ### Upcoming on Epic
-- **Mystery Game 3 - Holiday Sale 2026** - starts `18 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
+- **Mystery Game 5 - Holiday Sale 2026** - starts `20 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
 
 ### Steam
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3))
-- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4))
-- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_4))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_5))
+- **Vampire Party** - Free to Keep ([Open](https://store.steampowered.com/app/5711280/Vampire_Party/?snr=1_7_7_2300_150_2))
+- **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_3))
 <!-- README_AUTO_SECTION:END -->
 
 ---

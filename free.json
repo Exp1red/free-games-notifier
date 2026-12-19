@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:My Time at Sandrock|UPCOMING:Mystery Game 3 - Holiday Sale 2026",
-  "updated_at": "2026-12-17T19:52:17.730663+00:00",
+  "signature": "CURRENT:1000xRESIST|UPCOMING:Mystery Game 5 - Holiday Sale 2026",
+  "updated_at": "2026-12-19T19:13:12.100397+00:00",
   "current_games": [
     {
-      "title": "My Time at Sandrock",
-      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-      "link": "https://store.epicgames.com/ru/p/my-time-at-sandrock",
-      "start": "17 Dec 2026, 23:00",
-      "end": "18 Dec 2026, 23:00"
+      "title": "1000xRESIST",
+      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "link": "https://store.epicgames.com/ru/p/1000xresist-fd0537",
+      "start": "19 Dec 2026, 23:00",
+      "end": "20 Dec 2026, 23:00"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 3 - Holiday Sale 2026",
+      "title": "Mystery Game 5 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/ru/p/[]",
-      "start": "18 Dec 2026, 23:00",
-      "end": "19 Dec 2026, 23:00"
+      "start": "20 Dec 2026, 23:00",
+      "end": "21 Dec 2026, 23:00"
     }
   ]
 }
