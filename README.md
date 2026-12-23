@@ -35,19 +35,19 @@ Version 2.7 focuses on cleaner test runs, safer JSON state handling, and quieter
 <!-- README_AUTO_SECTION:START -->
 ## Free Games Right Now
 
-Last updated: **23 Dec 2026, 02:26 AM IST**  
+Last updated: **24 Dec 2026, 02:19 AM IST**  
 Source: Epic fallback from saved state, Steam live data
 
 ### Epic Games
-- **Dungeon Clawler** - free until `23 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/dungeon-clawler-e9f16f))
+- **Fortune Seller** - free until `24 Dec 2026, 23:00` ([Claim](https://store.epicgames.com/ru/p/fortune-seller-218103))
 
 ### Upcoming on Epic
-- **Mystery Game 8 - Holiday Sale 2026** - starts `23 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
+- **Mystery Game 9 - Holiday Sale 2026** - starts `24 Dec 2026, 23:00` ([Store page](https://store.epicgames.com/ru/p/[]))
 
 ### Steam
-- **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_4))
-- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_5))
-- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_3))
+- **Avatar Legends: The Fighting Game - Tagah Character Pack** - Free to Keep ([Open](https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack/?snr=1_7_7_2300_150_5))
+- **The Holiday Express** - Free to Keep ([Open](https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_3))
+- **Train Sim World® 7: Metrolink Holiday Train Pack** - Free to Keep ([Open](https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_4))
 - **World of Warships — Starter Pack: Ishizuchi** - Free to Keep ([Open](https://store.steampowered.com/app/844890/World_of_Warships_Starter_Pack_Ishizuchi/?snr=1_7_7_2300_150_2))
 <!-- README_AUTO_SECTION:END -->
 
