@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:DEATHLOOP|UPCOMING:Mystery Game 11 - Holiday Sale 2026",
-  "updated_at": "2026-12-25T20:44:32.736167+00:00",
+  "signature": "CURRENT:UNBEATABLE|UPCOMING:Mystery Game 12 - Holiday Sale 2026",
+  "updated_at": "2026-12-26T19:32:17.861368+00:00",
   "current_games": [
     {
-      "title": "DEATHLOOP",
-      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-      "link": "https://store.epicgames.com/ru/p/deathloop",
-      "start": "25 Dec 2026, 23:00",
-      "end": "26 Dec 2026, 23:00"
+      "title": "UNBEATABLE",
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+      "link": "https://store.epicgames.com/ru/p/unbeatable-e0ea49",
+      "start": "26 Dec 2026, 23:00",
+      "end": "27 Dec 2026, 23:00"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 11 - Holiday Sale 2026",
+      "title": "Mystery Game 12 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/ru/p/[]",
-      "start": "26 Dec 2026, 23:00",
-      "end": "27 Dec 2026, 23:00"
+      "start": "27 Dec 2026, 23:00",
+      "end": "28 Dec 2026, 23:00"
     }
   ]
 }
