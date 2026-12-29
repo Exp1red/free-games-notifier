@@ -1,22 +1,22 @@
 {
-  "signature": "CURRENT:Monument Valley 3|UPCOMING:Mystery Game 13 - Holiday Sale 2026",
-  "updated_at": "2026-12-27T19:55:38.050331+00:00",
+  "signature": "CURRENT:Alien: Isolation|UPCOMING:Mystery Game 14 - Holiday Sale 2026",
+  "updated_at": "2026-12-29T00:15:23.769718+00:00",
   "current_games": [
     {
-      "title": "Monument Valley 3",
-      "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-      "link": "https://store.epicgames.com/ru/p/monument-valley-3-e8f642",
-      "start": "27 Dec 2026, 23:00",
-      "end": "28 Dec 2026, 23:00"
+      "title": "Alien: Isolation",
+      "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+      "link": "https://store.epicgames.com/ru/p/alien-isolation",
+      "start": "28 Dec 2026, 23:00",
+      "end": "29 Dec 2026, 23:00"
     }
   ],
   "upcoming_games": [
     {
-      "title": "Mystery Game 13 - Holiday Sale 2026",
+      "title": "Mystery Game 14 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "link": "https://store.epicgames.com/ru/p/[]",
-      "start": "28 Dec 2026, 23:00",
-      "end": "29 Dec 2026, 23:00"
+      "start": "29 Dec 2026, 23:00",
+      "end": "30 Dec 2026, 23:00"
     }
   ]
 }
